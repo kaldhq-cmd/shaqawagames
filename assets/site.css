@@ -28,7 +28,15 @@ h1{font:400 clamp(58px,13vw,150px)/1.02 Lalezar,sans-serif;text-align:center;mar
 h3{font:400 30px/1.2 Lalezar,sans-serif;margin:16px 0 2px}.house p{margin:0}.house:not(.game){text-align:center}
 .open:hover .l{transform:rotateY(88deg)}.open:hover .r{transform:rotateY(-88deg)}
 .info{display:flex;gap:14px;align-items:flex-start;margin-top:18px}.info img{border-radius:14px;flex:none}.info h3{margin:0}
+.more{display:inline-block;margin:16px 10px 0;padding:10px 6px;min-height:48px;color:#2b1508;font-weight:700}
 .get{display:inline-block;margin-top:16px;padding:10px 24px;min-height:48px;background:#2b1508;color:#fbf4e6;border-radius:6px;font-weight:700;text-decoration:none}.get:hover{background:#8c2a1b}
 footer{background:#5b3018;border-top:14px solid #7d4524;color:#fbf4e6;text-align:center;padding:30px 16px 40px}footer p{margin:0}footer a{color:#ffd27a;overflow-wrap:anywhere}footer nav{margin-top:12px;display:flex;gap:26px;justify-content:center}
 :focus-visible{outline:4px solid #ffd27a;outline-offset:4px}
 @media (max-width:760px){.street{grid-template-columns:1fr 1fr;column-gap:22px}.game{grid-column:1/-1;padding-bottom:34px}.frame{height:250px}.game .frame{height:clamp(190px,54vw,330px)}.lead{margin-bottom:34px}}
+.two{justify-content:space-between;align-items:center}.home{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#2b1508;font:400 26px/1 Lalezar,sans-serif;text-decoration:none}.home:hover{text-decoration:underline}
+.gp{padding-top:40px;padding-bottom:48px}.col{max-width:1000px;margin:0 auto}
+.top{display:flex;gap:28px;align-items:center;margin-bottom:40px}.top>img{border-radius:28px;flex:none}
+.gp h1{font-size:clamp(44px,8vw,88px);text-align:start}.gp .lead{text-align:start;margin:6px 0 0}.free{margin:8px 0 0}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:18px}.shots figure{margin:0;border:8px solid #fbf4e6}.shots img{display:block;width:100%;height:auto}.big{grid-column:1/-1}
+.help{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px}.help a{display:block;height:100%;background:#fbf4e6;color:#2b1508;padding:18px 22px;text-decoration:none}.help a:hover h2{text-decoration:underline}.help h2{font:400 30px/1.2 Lalezar,sans-serif;margin:0;color:#8c2a1b}.help p{margin:4px 0 0}
+@media (max-width:640px){.top{flex-direction:column;align-items:center;text-align:center;gap:16px}.gp h1,.gp .lead{text-align:center}.help,.shots{grid-template-columns:1fr}.top>img{width:104px;height:104px}}
