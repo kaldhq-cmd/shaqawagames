@@ -48,3 +48,4 @@ footer{background:#0f0c13;border-top:14px solid #d8202f;color:#fbf4e6;text-align
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.grid.two2{grid-template-columns:1fr 1fr}.grid figure{margin:0;border:8px solid #fbf4e6;background:#fbf4e6;color:#2b1508}.grid img{display:block;width:100%;height:auto}.grid figcaption{padding:8px 4px 2px;text-align:center;font:400 24px/1.2 Lalezar,sans-serif}
 .house .tag{display:inline-block;margin-top:10px;padding:2px 14px;background:#1f6a52;color:#fbf4e6;border-radius:6px;font-weight:700}.house h3 a{color:inherit;text-decoration:none}.house h3 a:hover{text-decoration:underline}.s1.open .leaf{--d:#1f6a52;--b:#114535;--a:#f0a93a}
 @media (max-width:640px){.duo{grid-template-columns:1fr}.duo video{max-width:340px;margin:0 auto}.grid{grid-template-columns:1fr 1fr;gap:12px}.grid figure{border-width:6px}}
+.bill{width:100%;height:auto;border:8px solid #fbf4e6;margin-bottom:36px;box-sizing:border-box}
