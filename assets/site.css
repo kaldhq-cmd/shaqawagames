@@ -49,3 +49,6 @@ footer{background:#0f0c13;border-top:14px solid #d8202f;color:#fbf4e6;text-align
 .house .tag{display:inline-block;margin-top:10px;padding:2px 14px;background:#1f6a52;color:#fbf4e6;border-radius:6px;font-weight:700}.house h3 a{color:inherit;text-decoration:none}.house h3 a:hover{text-decoration:underline}.s1.open .leaf{--d:#1f6a52;--b:#114535;--a:#f0a93a}
 @media (max-width:640px){.duo{grid-template-columns:1fr}.duo video{max-width:340px;margin:0 auto}.grid{grid-template-columns:1fr 1fr;gap:12px}.grid figure{border-width:6px}}
 .bill{width:100%;height:auto;border:8px solid #fbf4e6;margin-bottom:36px;box-sizing:border-box}
+.soon.pc{display:inline-flex;align-items:center;gap:16px;padding:12px 24px;font-size:16px;line-height:1.25;text-align:start}
+.soon.pc svg{flex:none}
+.soon.pc b{display:block;font-family:Lalezar,Cairo,sans-serif;font-weight:400;font-size:30px;line-height:1.15}
